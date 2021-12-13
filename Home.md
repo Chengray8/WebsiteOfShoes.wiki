@@ -8,4 +8,4 @@
 ## 類別圖
 ![](https://i.imgur.com/wta4VBM.jpg)
 ## 時序圖
-[時序圖](https://www.websequencediagrams.com/files/render?link=mhCpOg85B5OKv8mzp3vnzKkJFMb8joFHTwO1sawKxtm4QCZLZbyqJi4HG9ZvybmH)
+![時序圖](https://www.websequencediagrams.com/files/render?link=mhCpOg85B5OKv8mzp3vnzKkJFMb8joFHTwO1sawKxtm4QCZLZbyqJi4HG9ZvybmH)
