@@ -6,6 +6,7 @@
 ## 使用案例設計圖
 ![](https://i.imgur.com/XAPCNt7.png)
 ## 類別圖
+![](https://img.onl/e8uFc)
 ![](https://i.imgur.com/wta4VBM.jpg)
 ## 時序圖
 ![時序圖](https://www.websequencediagrams.com/files/render?link=mhCpOg85B5OKv8mzp3vnzKkJFMb8joFHTwO1sawKxtm4QCZLZbyqJi4HG9ZvybmH)
