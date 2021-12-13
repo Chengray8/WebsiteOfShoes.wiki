@@ -1,1 +1,1 @@
-![](https://ppt.cc/fjQAhx )
+![](https://ppt.cc/fjQAhx)
