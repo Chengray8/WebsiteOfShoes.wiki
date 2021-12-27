@@ -4,7 +4,7 @@
 小組成員： 程品叡D0815961、李洋旭D0852974、仝昭元D0853266、余品嫻D0816015
 
 ## 使用案例設計圖
-![](https://i.imgur.com/XAPCNt7.png)
+![](https://i.imgur.com/jXza5hb.png)
 ## 類別圖
 ![](https://img.onl/e8uFc)
 ## 時序圖
